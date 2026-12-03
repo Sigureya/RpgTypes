@@ -49,4 +49,5 @@ export interface Rmmz_BattlerBase
   addParam(paramId: number, value: number): void;
   _tp: number;
   _mp: number;
+  isHidden(): boolean;
 }
